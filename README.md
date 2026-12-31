@@ -1,0 +1,1 @@
+# cekirdekten-gizlilik
